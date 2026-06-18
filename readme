@@ -1,0 +1,43 @@
+# 🎬 Netflix Data Analysis Dashboard
+
+An end-to-end Data Science project that transforms raw Netflix dataset insights into an interactive, user-friendly web application. This project covers the complete workflow from data cleaning and exploratory data analysis (EDA) to deploying a dynamic dashboard.
+
+---
+
+## 🚀 Project Overview
+
+The goal of this project is to analyze the trends, distributions, and patterns of movies and TV shows available on Netflix. Using **Python** and **Streamlit**, the application allows users to filter data dynamically by country and view real-time statistical updates through visual charts and KPI metrics.
+
+### 📊 Key Features
+- **Dynamic KPI Cards:** Displays real-time counts for Total Titles, Movies, TV Shows, and unique Countries.
+- **Interactive Visualizations:** 
+  - Pie chart for content distribution (Movies vs. TV Shows).
+  - Bar charts for top performing countries and content rating distributions.
+  - Line graph showcasing the progression of content added over the years.
+- **Sidebar Filters:** Interactive dropdown menu to filter the entire dashboard view by specific countries.
+
+---
+
+## 🛠️ Tech Stack & Libraries
+
+- **Language:** Python
+- **Data Manipulation:** Pandas, NumPy
+- **Data Visualization:** Matplotlib, Seaborn, Plotly Express
+- **Web Framework:** Streamlit
+
+---
+
+## 📁 Project Structure
+
+```text
+NETFLIX-DATA-ANALYSIS/
+│
+├── images/                           # Folder containing dashboard screenshots
+├── venv/                             # Virtual environment
+├── .gitignore                        # Git ignore file
+├── analysis.ipynb                    # Jupyter Notebook for raw EDA & testing
+├── app.py                            # Core Streamlit application script
+├── netflix_titles_cleaned.csv        # Preprocessed and cleaned dataset
+├── netflix_titles.csv                # Original raw dataset
+├── readme.md                         # Project documentation
+└── requirement.txt                   # Required Python packages
